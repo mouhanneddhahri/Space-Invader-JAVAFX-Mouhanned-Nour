@@ -1,0 +1,12 @@
+[2025-12-19 21:28:21] [INFO] Logger initialized.
+[2025-12-19 21:28:21] [INFO] Application Starting...
+[2025-12-19 21:28:21] [INFO] Game Engine Initialized
+[2025-12-19 21:28:21] [STATE] Game: NULL -> MenuState
+[2025-12-19 21:28:25] [INFO] Game Started
+[2025-12-19 21:28:25] [STATE] Game: MenuState -> PlayingState
+[2025-12-19 21:28:41] [HIT] Player hit! HP: 2
+[2025-12-19 21:29:03] [HIT] Player hit! HP: 1
+[2025-12-19 21:29:04] [HIT] Player hit! HP: 0
+[2025-12-19 21:29:04] [STATE] Game: PlayingState -> GameOverState
+[2025-12-19 21:29:07] [INFO] Application Stopping...
+[2025-12-19 21:29:07] [INFO] Closing logger.
